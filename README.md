@@ -1,2 +1,1 @@
-# Random-Name-Picker
-This program allows the user to enter multiple participant names, then shuffles them into a random order. 
+This program allows the user to enter multiple participant names, then shuffles them into a random order. The user first specifies how many names they want to enter, types each name, and the program uses a randomization algorithm (Fisher–Yates shuffle) to rearrange the names. Finally, it displays the list in the new randomized order, making it useful for event games, lucky draws, or assigning random turns.
